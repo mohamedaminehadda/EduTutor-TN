@@ -1,0 +1,488 @@
+{
+  "couverture": {
+    "réponses notées": {
+      "fr": 36,
+      "ar": 36,
+      "tn": 36
+    },
+    "questions Q/R": {
+      "fr": 29,
+      "ar": 29,
+      "tn": 29
+    }
+  },
+  "retrieval_par_langue": [
+    {
+      "mode": "lexical",
+      "lang": "all",
+      "n_rep": 72,
+      "n_non_rep": 15,
+      "rappel@5": 0.611,
+      "MRR": 0.44,
+      "faux_refus": 0.472,
+      "abstention_correcte": 1.0
+    },
+    {
+      "mode": "lexical",
+      "lang": "ar",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.333,
+      "MRR": 0.196,
+      "faux_refus": 0.667,
+      "abstention_correcte": 1.0
+    },
+    {
+      "mode": "lexical",
+      "lang": "fr",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.667,
+      "MRR": 0.512,
+      "faux_refus": 0.583,
+      "abstention_correcte": 1.0
+    },
+    {
+      "mode": "lexical",
+      "lang": "tn",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.833,
+      "MRR": 0.612,
+      "faux_refus": 0.167,
+      "abstention_correcte": 1.0
+    },
+    {
+      "mode": "dense",
+      "lang": "all",
+      "n_rep": 72,
+      "n_non_rep": 15,
+      "rappel@5": 0.736,
+      "MRR": 0.62,
+      "faux_refus": 0.153,
+      "abstention_correcte": 0.6
+    },
+    {
+      "mode": "dense",
+      "lang": "ar",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.583,
+      "MRR": 0.514,
+      "faux_refus": 0.375,
+      "abstention_correcte": 0.8
+    },
+    {
+      "mode": "dense",
+      "lang": "fr",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.833,
+      "MRR": 0.706,
+      "faux_refus": 0.0,
+      "abstention_correcte": 0.2
+    },
+    {
+      "mode": "dense",
+      "lang": "tn",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.792,
+      "MRR": 0.639,
+      "faux_refus": 0.083,
+      "abstention_correcte": 0.8
+    },
+    {
+      "mode": "hybrid",
+      "lang": "all",
+      "n_rep": 72,
+      "n_non_rep": 15,
+      "rappel@5": 0.694,
+      "MRR": 0.538,
+      "faux_refus": 0.153,
+      "abstention_correcte": 0.6
+    },
+    {
+      "mode": "hybrid",
+      "lang": "ar",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.5,
+      "MRR": 0.403,
+      "faux_refus": 0.458,
+      "abstention_correcte": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "lang": "fr",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.75,
+      "MRR": 0.587,
+      "faux_refus": 0.0,
+      "abstention_correcte": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "lang": "tn",
+      "n_rep": 24,
+      "n_non_rep": 5,
+      "rappel@5": 0.833,
+      "MRR": 0.623,
+      "faux_refus": 0.0,
+      "abstention_correcte": 0.6
+    }
+  ],
+  "ablation_embeddings": [
+    {
+      "embedder": "multilingual-e5-base",
+      "lang": "ar",
+      "n": 24,
+      "rappel@5": 0.583
+    },
+    {
+      "embedder": "multilingual-e5-base",
+      "lang": "fr",
+      "n": 24,
+      "rappel@5": 0.833
+    },
+    {
+      "embedder": "multilingual-e5-base",
+      "lang": "tn",
+      "n": 24,
+      "rappel@5": 0.792
+    },
+    {
+      "embedder": "bge-m3",
+      "lang": "ar",
+      "n": 24,
+      "rappel@5": 0.667
+    },
+    {
+      "embedder": "bge-m3",
+      "lang": "fr",
+      "n": 24,
+      "rappel@5": 0.917
+    },
+    {
+      "embedder": "bge-m3",
+      "lang": "tn",
+      "n": 24,
+      "rappel@5": 0.875
+    },
+    {
+      "embedder": "paraphrase-multilingual-mpnet-base-v2",
+      "lang": "ar",
+      "n": 24,
+      "rappel@5": 0.417
+    },
+    {
+      "embedder": "paraphrase-multilingual-mpnet-base-v2",
+      "lang": "fr",
+      "n": 24,
+      "rappel@5": 0.708
+    },
+    {
+      "embedder": "paraphrase-multilingual-mpnet-base-v2",
+      "lang": "tn",
+      "n": 24,
+      "rappel@5": 0.542
+    }
+  ],
+  "notation_cv": {
+    "Bronze TF-IDF + seuil": {
+      "spearman": [
+        0.371,
+        0.002
+      ],
+      "kappa_w": [
+        0.343,
+        0.012
+      ],
+      "MAE": [
+        7.175,
+        0.035
+      ]
+    },
+    "Embeddings figés + régression": {
+      "spearman": [
+        0.561,
+        0.009
+      ],
+      "kappa_w": [
+        0.587,
+        0.008
+      ],
+      "MAE": [
+        4.666,
+        0.044
+      ]
+    },
+    "Features sans longueur": {
+      "spearman": [
+        0.69,
+        0.015
+      ],
+      "kappa_w": [
+        0.726,
+        0.008
+      ],
+      "MAE": [
+        3.877,
+        0.076
+      ]
+    },
+    "Features complet": {
+      "spearman": [
+        0.688,
+        0.014
+      ],
+      "kappa_w": [
+        0.719,
+        0.015
+      ],
+      "MAE": [
+        3.925,
+        0.049
+      ]
+    }
+  },
+  "correcteur_retenu": {
+    "config": "Features sans longueur",
+    "coefficients": {
+      "cos_ref": 0.2188,
+      "cos_question": 0.2112,
+      "tfidf_ref": 0.0368,
+      "couverture_lex": 0.0813,
+      "precision_lex": -0.232
+    }
+  },
+  "biais_longueur": [
+    {
+      "grader": "Bronze TF-IDF + seuil",
+      "rho(longueur, note prédite)": -0.092,
+      "rho(longueur, erreur signée)": -0.103,
+      "Δ pad (moy ± std graines)": "-1.33 ± 0.04",
+      "p Wilcoxon pad": 0.0,
+      "% |Δ pad| > 1 pt": 26.9,
+      "Δ dup (moy ± std graines)": "+0.00 ± 0.01",
+      "p Wilcoxon dup": 0.6873
+    },
+    {
+      "grader": "Features sans longueur",
+      "rho(longueur, note prédite)": -0.045,
+      "rho(longueur, erreur signée)": 0.122,
+      "Δ pad (moy ± std graines)": "+0.76 ± 0.04",
+      "p Wilcoxon pad": 0.0008,
+      "% |Δ pad| > 1 pt": 63.0,
+      "Δ dup (moy ± std graines)": "-0.16 ± 0.01",
+      "p Wilcoxon dup": 0.0877
+    },
+    {
+      "grader": "Features complet",
+      "rho(longueur, note prédite)": -0.078,
+      "rho(longueur, erreur signée)": 0.076,
+      "Δ pad (moy ± std graines)": "+0.47 ± 0.10",
+      "p Wilcoxon pad": 0.1358,
+      "% |Δ pad| > 1 pt": 60.2,
+      "Δ dup (moy ± std graines)": "-0.38 ± 0.05",
+      "p Wilcoxon dup": 0.0011
+    }
+  ],
+  "biais_langue_erreur": [
+    {
+      "lang": "ar",
+      "n": 36,
+      "MAE": 3.46,
+      "erreur signée moy.": -0.47,
+      "Spearman": 0.705,
+      "note moy. enseignant": 10.5
+    },
+    {
+      "lang": "fr",
+      "n": 36,
+      "MAE": 3.79,
+      "erreur signée moy.": -0.19,
+      "Spearman": 0.665,
+      "note moy. enseignant": 10.5
+    },
+    {
+      "lang": "tn",
+      "n": 36,
+      "MAE": 4.62,
+      "erreur signée moy.": 0.06,
+      "Spearman": 0.619,
+      "note moy. enseignant": 10.5
+    }
+  ],
+  "biais_langue_paires": [
+    {
+      "paire de langues": "ar - fr",
+      "n paires": 36,
+      "écart moyen (pts)": -0.28,
+      "% |écart| > 1 pt": 61.1,
+      "p Wilcoxon": 0.6261
+    },
+    {
+      "paire de langues": "ar - tn",
+      "n paires": 36,
+      "écart moyen (pts)": -0.53,
+      "% |écart| > 1 pt": 69.4,
+      "p Wilcoxon": 0.2515
+    },
+    {
+      "paire de langues": "fr - tn",
+      "n paires": 36,
+      "écart moyen (pts)": -0.25,
+      "% |écart| > 1 pt": 83.3,
+      "p Wilcoxon": 0.6116
+    }
+  ],
+  "llm_juge": {
+    "v1_toutes": {
+      "kappa": 0.9343379978471474,
+      "ic95": [
+        0.8326933625891388,
+        1.0
+      ],
+      "accord": 0.9672131147540983,
+      "precision": 0.9393939393939394,
+      "rappel": 1.0
+    },
+    "v1_hors_fewshot": {
+      "kappa": 0.9271523178807947,
+      "ic95": [
+        0.8175182481751825,
+        1.0
+      ],
+      "accord": 0.9636363636363636,
+      "precision": 0.9333333333333333,
+      "rappel": 1.0
+    },
+    "v2_hors_fewshot": {
+      "kappa": 0.03508771929824572,
+      "ic95": [
+        0.020942408376963484,
+        0.12252117822107199
+      ],
+      "accord": 0.509090909090909,
+      "precision": 1.0,
+      "rappel": 0.03571428571428571
+    },
+    "retenu": "v1",
+    "verdict": "VALIDÉ (kappa >= 0,6)",
+    "prompt_v2": "Tu es un enseignant de NLP qui valide des questions de quiz générées automatiquement. Une question est ACCEPTABLE si : (1) elle est claire et grammaticalement correcte ; (2) la réponse de référence y répond directement ; (3) elle porte sur une notion du cours (pas sur un numéro de page, une mise en page ou une phrase tronquée) ; (4) elle ne pose qu'une seule question. Réponds uniquement par OUI ou NON.",
+    "modele": "Qwen/Qwen2.5-3B-Instruct"
+  },
+  "explicabilite": {
+    "tau_cov": 0.9,
+    "tau_sup": 0.87,
+    "spearman_couverture_vs_enseignant": 0.3922241913339371
+  },
+  "hallucinations_auto": [
+    {
+      "version": "v1",
+      "lang": "all",
+      "n": 105,
+      "hallucination (LLM-juge) %": 5.7,
+      "mots non ancrés (moy.)": 0.769
+    },
+    {
+      "version": "v1",
+      "lang": "ar",
+      "n": 35,
+      "hallucination (LLM-juge) %": 8.6,
+      "mots non ancrés (moy.)": 0.883
+    },
+    {
+      "version": "v1",
+      "lang": "fr",
+      "n": 35,
+      "hallucination (LLM-juge) %": 0.0,
+      "mots non ancrés (moy.)": 0.677
+    },
+    {
+      "version": "v1",
+      "lang": "tn",
+      "n": 35,
+      "hallucination (LLM-juge) %": 8.6,
+      "mots non ancrés (moy.)": 0.748
+    },
+    {
+      "version": "v2",
+      "lang": "all",
+      "n": 105,
+      "hallucination (LLM-juge) %": 4.8,
+      "mots non ancrés (moy.)": 0.418
+    },
+    {
+      "version": "v2",
+      "lang": "ar",
+      "n": 35,
+      "hallucination (LLM-juge) %": 2.9,
+      "mots non ancrés (moy.)": 0.476
+    },
+    {
+      "version": "v2",
+      "lang": "fr",
+      "n": 35,
+      "hallucination (LLM-juge) %": 2.9,
+      "mots non ancrés (moy.)": 0.302
+    },
+    {
+      "version": "v2",
+      "lang": "tn",
+      "n": 35,
+      "hallucination (LLM-juge) %": 8.6,
+      "mots non ancrés (moy.)": 0.477
+    },
+    {
+      "version": "v3",
+      "lang": "all",
+      "n": 105,
+      "hallucination (LLM-juge) %": 1.0,
+      "mots non ancrés (moy.)": 0.0
+    },
+    {
+      "version": "v3",
+      "lang": "ar",
+      "n": 35,
+      "hallucination (LLM-juge) %": 0.0,
+      "mots non ancrés (moy.)": 0.0
+    },
+    {
+      "version": "v3",
+      "lang": "fr",
+      "n": 35,
+      "hallucination (LLM-juge) %": 0.0,
+      "mots non ancrés (moy.)": 0.0
+    },
+    {
+      "version": "v3",
+      "lang": "tn",
+      "n": 35,
+      "hallucination (LLM-juge) %": 2.9,
+      "mots non ancrés (moy.)": 0.0
+    }
+  ],
+  "hallucinations_humain": {
+    "par_version": {
+      "v1": {
+        "n": 19,
+        "hallucination": 0.0,
+        "non_fidele": 0.263
+      },
+      "v2": {
+        "n": 21,
+        "hallucination": 0.0,
+        "non_fidele": 0.286
+      }
+    },
+    "kappa_AB": 1.0,
+    "kappa_auto_vs_humain": 0.140625
+  },
+  "figures": [
+    "biais_langue.png",
+    "biais_longueur.png"
+  ]
+}

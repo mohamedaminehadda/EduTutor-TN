@@ -1,0 +1,30 @@
+# Node / Next.js (interface)
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+modeles/
+
+# Secrets : ne jamais pousser
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modèles lourds
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# Système
+.DS_Store
+Thumbs.db

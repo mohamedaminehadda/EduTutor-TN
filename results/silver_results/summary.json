@@ -1,0 +1,113 @@
+{
+  "embedder": "intfloat/multilingual-e5-base",
+  "llm": "Qwen/Qwen2.5-3B-Instruct",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "retrieval": [
+    {
+      "mode": "lexical",
+      "seuil": 0.15,
+      "rappel@5": 0.667,
+      "MRR": 0.512,
+      "faux_refus(test)": 0.417,
+      "abst_correcte(test)": 1.0
+    },
+    {
+      "mode": "dense",
+      "seuil": 0.836,
+      "rappel@5": 0.833,
+      "MRR": 0.706,
+      "faux_refus(test)": 0.167,
+      "abst_correcte(test)": 0.667
+    },
+    {
+      "mode": "hybrid",
+      "seuil": 0.828,
+      "rappel@5": 0.75,
+      "MRR": 0.587,
+      "faux_refus(test)": 0.083,
+      "abst_correcte(test)": 0.667
+    }
+  ],
+  "thresholds": {
+    "lexical": 0.15,
+    "dense": 0.8364,
+    "hybrid": 0.8282
+  },
+  "quiz_diversity": [
+    {
+      "index": "règles (Bronze)",
+      "n": 60.0,
+      "distinct-2": 0.611,
+      "diversité (1-cos)": 0.993
+    },
+    {
+      "index": "LLM seul",
+      "n": 61.0,
+      "distinct-2": 0.717,
+      "diversité (1-cos)": 0.954
+    },
+    {
+      "index": "LLM + juge",
+      "n": 33.0,
+      "distinct-2": 0.774,
+      "diversité (1-cos)": 0.948
+    }
+  ],
+  "quiz_acceptance": [
+    {
+      "index": "règles (Bronze)",
+      "n_juges": 60.0,
+      "taux_acceptation": 0.333
+    },
+    {
+      "index": "LLM seul",
+      "n_juges": 61.0,
+      "taux_acceptation": 0.574
+    },
+    {
+      "index": "LLM + juge",
+      "n_juges": 33.0,
+      "taux_acceptation": 0.576
+    }
+  ],
+  "grading": [
+    {
+      "config": "Bronze TF-IDF + seuil",
+      "spearman": "0.708",
+      "kappa_w": "0.968",
+      "MAE": "1.670"
+    },
+    {
+      "config": "Embeddings figés + régression",
+      "spearman": "0.754",
+      "kappa_w": "0.913",
+      "MAE": "1.883"
+    },
+    {
+      "config": "XLM-R fine-tuné (réf + réponse)",
+      "spearman": "0.130 ± 0.420",
+      "kappa_w": "0.000 ± 0.000",
+      "MAE": "5.842 ± 0.352"
+    },
+    {
+      "config": "XLM-R fine-tuné (sans référence)",
+      "spearman": "0.841 ± 0.087",
+      "kappa_w": "0.267 ± 0.249",
+      "MAE": "5.613 ± 0.528"
+    },
+    {
+      "config": "CamemBERT fine-tuné (réf + réponse)",
+      "spearman": "-0.251 ± 0.096",
+      "kappa_w": "-0.067 ± 0.094",
+      "MAE": "5.858 ± 0.039"
+    }
+  ],
+  "rag": {
+    "fidelite": 0.3684210526315789,
+    "comportement_correct": 0.8275862068965517
+  }
+}

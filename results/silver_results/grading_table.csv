@@ -1,0 +1,6 @@
+config,spearman,kappa_w,MAE
+Bronze TF-IDF + seuil,0.708,0.968,1.670
+Embeddings figés + régression,0.754,0.913,1.883
+XLM-R fine-tuné (réf + réponse),0.130 ± 0.420,0.000 ± 0.000,5.842 ± 0.352
+XLM-R fine-tuné (sans référence),0.841 ± 0.087,0.267 ± 0.249,5.613 ± 0.528
+CamemBERT fine-tuné (réf + réponse),-0.251 ± 0.096,-0.067 ± 0.094,5.858 ± 0.039

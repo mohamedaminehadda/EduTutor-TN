@@ -1,0 +1,329 @@
+{
+  "avertissement": "Corpus d'exemple rédigé pour la démonstration, à remplacer par les vrais supports du module.",
+  "chapitres": [
+    {
+      "code": "Ch1",
+      "titre": "Fondements, taxonomie des tâches, workflow",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Qu'est-ce que le NLP ?",
+          "texte": "Le traitement automatique du langage naturel, ou NLP, étudie comment une machine peut analyser, comprendre et produire du langage humain. Le NLP combine la linguistique, les statistiques et l'apprentissage automatique. Il traite aussi bien le texte écrit que la parole transcrite.",
+          "notions": ["NLP", "traitement automatique du langage naturel"]
+        },
+        {
+          "numero": 2,
+          "titre": "Taxonomie des tâches",
+          "texte": "La classification de texte attribue une étiquette à un document entier. L'étiquetage de séquence attribue une étiquette à chaque token, comme dans la reconnaissance d'entités nommées. La génération de texte produit une nouvelle séquence, comme la traduction ou le résumé.",
+          "notions": ["classification de texte", "étiquetage de séquence", "reconnaissance d'entités nommées", "génération de texte"]
+        },
+        {
+          "numero": 3,
+          "titre": "Workflow d'un projet NLP",
+          "texte": "Un projet NLP commence par la définition de la tâche et de la métrique. La collecte des données précède l'annotation, le prétraitement, puis l'entraînement et l'évaluation. Le jeu de test est fixé dès le début et ne sert jamais à choisir un hyperparamètre. Une baseline simple sert de point de comparaison pour tout modèle plus complexe.",
+          "notions": ["workflow", "jeu de test", "baseline"]
+        },
+        {
+          "numero": 4,
+          "titre": "Annotation et accord",
+          "texte": "L'annotation associe une étiquette humaine à chaque exemple en suivant un guide d'annotation. Le coefficient kappa mesure l'accord entre annotateurs en corrigeant l'accord dû au hasard. Un kappa faible signale un guide ambigu ou une tâche mal définie.",
+          "notions": ["annotation", "guide d'annotation", "kappa"]
+        }
+      ]
+    },
+    {
+      "code": "Ch2",
+      "titre": "Analyse lexicale et morphologique",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Tokenisation",
+          "texte": "La tokenisation découpe un texte en unités appelées tokens. Un token peut être un mot, une ponctuation ou un sous-mot. Le français pose des difficultés avec les élisions, et l'arabe avec les clitiques collés aux mots.",
+          "notions": ["tokenisation", "token", "clitiques"]
+        },
+        {
+          "numero": 2,
+          "titre": "Normalisation",
+          "texte": "La normalisation ramène les variantes d'un texte à une forme commune. Elle comprend la mise en minuscules, la suppression des accents et le traitement des caractères spéciaux. En arabe, la normalisation unifie les formes de l'alif et supprime les voyelles brèves.",
+          "notions": ["normalisation", "alif", "voyelles brèves"]
+        },
+        {
+          "numero": 3,
+          "titre": "Lemmatisation et racinisation",
+          "texte": "La lemmatisation ramène un mot à sa forme de dictionnaire, appelée lemme. La racinisation coupe les suffixes d'un mot sans garantir un vrai mot. La racinisation est plus rapide, mais la lemmatisation est plus précise.",
+          "notions": ["lemmatisation", "lemme", "racinisation"]
+        },
+        {
+          "numero": 4,
+          "titre": "Sous-mots et BPE",
+          "texte": "La tokenisation en sous-mots découpe les mots rares en morceaux fréquents. L'algorithme BPE fusionne à chaque étape la paire de symboles la plus fréquente. Cette approche évite les mots inconnus et convient aux modèles comme BERT et GPT.",
+          "notions": ["sous-mots", "BPE"]
+        }
+      ]
+    },
+    {
+      "code": "Ch3",
+      "titre": "Analyse syntaxique",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Étiquetage morphosyntaxique",
+          "texte": "L'étiquetage morphosyntaxique, ou POS tagging, attribue à chaque mot sa catégorie grammaticale, comme nom, verbe ou adjectif. Les outils comme spaCy proposent des modèles préentraînés. Cette information sert à filtrer les mots ou à construire des règles.",
+          "notions": ["étiquetage morphosyntaxique", "POS tagging", "catégorie grammaticale"]
+        },
+        {
+          "numero": 2,
+          "titre": "Analyse en dépendances",
+          "texte": "L'analyse en dépendances relie chaque mot à sa tête syntaxique par une relation étiquetée. Le verbe principal est la racine de l'arbre de dépendances. Les relations sujet et objet permettent d'extraire des triplets sujet-verbe-objet.",
+          "notions": ["analyse en dépendances", "arbre de dépendances", "triplets sujet-verbe-objet"]
+        },
+        {
+          "numero": 3,
+          "titre": "Chunking",
+          "texte": "Le chunking regroupe des mots voisins en groupes syntaxiques courts, comme les groupes nominaux. Le chunking est plus simple qu'une analyse complète de la phrase. Il s'appuie sur des patrons d'étiquettes POS.",
+          "notions": ["chunking", "groupes nominaux"]
+        }
+      ]
+    },
+    {
+      "code": "Ch4",
+      "titre": "Sémantique et pragmatique",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "WordNet et relations lexicales",
+          "texte": "WordNet est une base lexicale qui organise les mots en ensembles de synonymes appelés synsets. L'hyperonymie relie un mot à un terme plus général, comme chien et animal. La polysémie désigne un mot qui possède plusieurs sens.",
+          "notions": ["WordNet", "synsets", "hyperonymie", "polysémie"]
+        },
+        {
+          "numero": 2,
+          "titre": "Similarité sémantique",
+          "texte": "La similarité sémantique mesure la proximité de sens entre deux mots ou deux phrases. La similarité cosinus compare l'angle entre deux vecteurs. Deux phrases peuvent être proches en sens sans partager de mots.",
+          "notions": ["similarité sémantique", "similarité cosinus"]
+        },
+        {
+          "numero": 3,
+          "titre": "Pragmatique et intentions",
+          "texte": "La pragmatique étudie le sens d'un énoncé selon son contexte d'usage. Un acte de langage désigne ce que fait le locuteur en parlant, comme demander, promettre ou ordonner. La détection d'intention identifie l'objectif d'un utilisateur dans un assistant.",
+          "notions": ["pragmatique", "acte de langage", "détection d'intention"]
+        },
+        {
+          "numero": 4,
+          "titre": "Cohérence et coréférence",
+          "texte": "La coréférence relie les expressions qui désignent la même entité, comme un pronom et son antécédent. La cohérence désigne l'enchaînement logique des idées dans un texte. La résolution de coréférence est utile pour suivre un dialogue sur plusieurs tours.",
+          "notions": ["coréférence", "cohérence", "antécédent"]
+        }
+      ]
+    },
+    {
+      "code": "Ch5",
+      "titre": "Représentations vectorielles",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Sac de mots",
+          "texte": "Le sac de mots, ou BoW, représente un document par le nombre d'occurrences de chaque mot. Cette représentation ignore l'ordre des mots. Les vecteurs obtenus sont longs et creux.",
+          "notions": ["sac de mots", "BoW", "occurrences"]
+        },
+        {
+          "numero": 2,
+          "titre": "TF-IDF",
+          "texte": "Le TF-IDF pondère un mot selon sa fréquence dans le document et sa rareté dans le corpus. Un mot présent dans presque tous les documents reçoit un poids faible. Le TF-IDF associé à un modèle linéaire reste une baseline solide en classification.",
+          "notions": ["TF-IDF", "rareté", "modèle linéaire"]
+        },
+        {
+          "numero": 3,
+          "titre": "Word2Vec et GloVe",
+          "texte": "Word2Vec apprend des vecteurs denses en prédisant un mot à partir de son contexte. Le modèle CBOW prédit le mot central, tandis que le modèle Skip-gram prédit les mots voisins. GloVe construit ses vecteurs à partir des cooccurrences globales du corpus.",
+          "notions": ["Word2Vec", "CBOW", "Skip-gram", "GloVe"]
+        },
+        {
+          "numero": 4,
+          "titre": "FastText et embeddings de phrases",
+          "texte": "FastText représente un mot par la somme des vecteurs de ses n-grammes de caractères. FastText peut donc produire un vecteur pour un mot inconnu, ce qui aide pour les langues riches en morphologie. Les embeddings de phrases représentent une phrase entière par un seul vecteur dense.",
+          "notions": ["FastText", "n-grammes de caractères", "embeddings de phrases"]
+        }
+      ]
+    },
+    {
+      "code": "Ch6",
+      "titre": "Modèles de langage et attention",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Modèles n-grammes",
+          "texte": "Un modèle de langage estime la probabilité d'une séquence de mots. Un modèle n-gramme suppose qu'un mot dépend seulement des n-1 mots précédents. Le lissage attribue une probabilité non nulle aux séquences jamais observées.",
+          "notions": ["modèle de langage", "modèle n-gramme", "lissage"]
+        },
+        {
+          "numero": 2,
+          "titre": "Perplexité",
+          "texte": "La perplexité mesure la capacité d'un modèle de langage à prédire un texte. Une perplexité basse indique que le modèle est moins surpris par le texte. Elle se calcule sur un corpus de test jamais vu pendant l'entraînement.",
+          "notions": ["perplexité"]
+        },
+        {
+          "numero": 3,
+          "titre": "Réseaux récurrents",
+          "texte": "Un réseau de neurones récurrent, ou RNN, lit une séquence mot par mot en gardant un état caché. Les RNN simples souffrent de la disparition du gradient sur les longues séquences. Les cellules LSTM et GRU limitent ce problème grâce à des portes.",
+          "notions": ["RNN", "état caché", "disparition du gradient", "LSTM"]
+        },
+        {
+          "numero": 4,
+          "titre": "Attention",
+          "texte": "L'attention permet au modèle de pondérer les parties de l'entrée les plus utiles à chaque étape. Le mécanisme compare une requête à des clés pour calculer des poids appliqués aux valeurs. L'attention a d'abord amélioré les modèles séquence-à-séquence en traduction.",
+          "notions": ["attention", "requête", "séquence-à-séquence"]
+        },
+        {
+          "numero": 5,
+          "titre": "Transformer",
+          "texte": "Le Transformer remplace la récurrence par l'auto-attention. L'auto-attention permet à chaque token de regarder tous les autres tokens de la séquence. L'encodage positionnel apporte l'information d'ordre au modèle. L'attention multi-têtes capte plusieurs types de relations en parallèle.",
+          "notions": ["Transformer", "auto-attention", "encodage positionnel", "attention multi-têtes"]
+        }
+      ]
+    },
+    {
+      "code": "Ch7",
+      "titre": "BERT, GPT et fine-tuning",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "BERT",
+          "texte": "BERT est un encodeur Transformer qui lit une phrase dans les deux sens. BERT est préentraîné à prédire des mots masqués. Le token spécial CLS fournit une représentation de toute la séquence pour la classification.",
+          "notions": ["BERT", "mots masqués", "CLS"]
+        },
+        {
+          "numero": 2,
+          "titre": "GPT et décodage",
+          "texte": "GPT est un décodeur Transformer entraîné à prédire le token suivant. Le décodage glouton choisit à chaque étape le token le plus probable. L'échantillonnage top-p limite le choix aux tokens qui cumulent une probabilité donnée. La température contrôle le caractère aléatoire de la génération.",
+          "notions": ["GPT", "décodage glouton", "top-p", "température"]
+        },
+        {
+          "numero": 3,
+          "titre": "Fine-tuning",
+          "texte": "Le fine-tuning adapte un modèle préentraîné à une tâche précise avec peu de données. Le fine-tuning complet met à jour tous les poids du modèle. Il demande plus de mémoire et peut surapprendre sur un petit jeu de données.",
+          "notions": ["fine-tuning", "fine-tuning complet"]
+        },
+        {
+          "numero": 4,
+          "titre": "LoRA",
+          "texte": "LoRA ajoute de petites matrices entraînables de faible rang aux couches du modèle, dont les poids d'origine restent gelés. LoRA réduit fortement le nombre de paramètres à entraîner. Cette méthode permet d'adapter de grands modèles sur un GPU gratuit.",
+          "notions": ["LoRA", "faible rang"]
+        }
+      ]
+    },
+    {
+      "code": "Ch8",
+      "titre": "LLM, instruction tuning et prompting",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Les LLM",
+          "texte": "Un LLM est un grand modèle de langage entraîné sur de très grandes quantités de texte. L'instruction tuning entraîne un LLM à suivre des consignes à partir de paires instruction et réponse. Les modèles ouverts peuvent être quantifiés pour tourner sur du matériel modeste.",
+          "notions": ["LLM", "instruction tuning", "quantifiés"]
+        },
+        {
+          "numero": 2,
+          "titre": "Prompting",
+          "texte": "Le prompting consiste à formuler la consigne donnée à un LLM pour obtenir le résultat voulu. Le zero-shot donne la consigne sans exemple, alors que le few-shot ajoute quelques exemples. Le raisonnement étape par étape, ou chain-of-thought, demande au modèle d'expliciter son raisonnement.",
+          "notions": ["prompting", "zero-shot", "few-shot", "chain-of-thought"]
+        },
+        {
+          "numero": 3,
+          "titre": "Évaluation des LLM",
+          "texte": "L'évaluation d'un LLM combine des métriques automatiques et une grille humaine. Un LLM-juge note les sorties d'un autre modèle selon des critères fixés. Un LLM-juge doit être validé contre des jugements humains avant d'être utilisé.",
+          "notions": ["LLM-juge", "grille humaine"]
+        }
+      ]
+    },
+    {
+      "code": "Ch9",
+      "titre": "RAG et recherche sémantique",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Principe du RAG",
+          "texte": "Le RAG, ou génération augmentée par la recherche, fournit au LLM des passages retrouvés dans un corpus avant de répondre. Cette approche ancre la réponse dans des sources et permet de les citer. Le RAG réduit les hallucinations mais ne les supprime pas.",
+          "notions": ["RAG", "génération augmentée par la recherche"]
+        },
+        {
+          "numero": 2,
+          "titre": "Recherche lexicale et BM25",
+          "texte": "BM25 est une fonction de classement lexicale qui attribue un score à un document selon les mots de la requête. BM25 tient compte de la fréquence des termes, de leur rareté et de la longueur du document. La recherche lexicale échoue quand la question et le passage n'emploient pas les mêmes mots.",
+          "notions": ["BM25", "recherche lexicale"]
+        },
+        {
+          "numero": 3,
+          "titre": "Recherche dense et hybride",
+          "texte": "La recherche dense compare la requête et les passages dans un espace d'embeddings. La recherche hybride combine les scores lexicaux et denses. Un reranker reclasse ensuite les meilleurs passages avec un modèle plus précis.",
+          "notions": ["recherche dense", "recherche hybride", "reranker"]
+        },
+        {
+          "numero": 4,
+          "titre": "Abstention et métriques du RAG",
+          "texte": "L'abstention consiste à refuser de répondre lorsque les passages retrouvés sont insuffisants. Le rappel@5 mesure la part des questions pour lesquelles un bon passage figure parmi les cinq premiers résultats. La fidélité mesure si chaque affirmation de la réponse est soutenue par les passages.",
+          "notions": ["abstention", "rappel@5", "fidélité"]
+        }
+      ]
+    },
+    {
+      "code": "Ch10",
+      "titre": "NLP multilingue, arabe et tunisien",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "NLP multilingue",
+          "texte": "Le NLP multilingue traite plusieurs langues avec une même chaîne. L'identification de langue détermine la langue d'un texte ou d'un segment. Les modèles multilingues comme XLM-R partagent une même représentation entre les langues. Les résultats doivent être rapportés par langue.",
+          "notions": ["NLP multilingue", "identification de langue", "XLM-R"]
+        },
+        {
+          "numero": 2,
+          "titre": "Arabe standard et dialectes",
+          "texte": "L'arabe standard moderne sert à l'écrit formel, tandis que les dialectes dominent à l'oral. La morphologie arabe est riche, avec des racines et des clitiques. L'absence fréquente de voyelles brèves à l'écrit augmente l'ambiguïté.",
+          "notions": ["arabe standard moderne", "dialectes", "racines"]
+        },
+        {
+          "numero": 3,
+          "titre": "Tunisien et arabizi",
+          "texte": "Le tunisien est un dialecte arabe influencé par le français, l'italien et l'amazighe. L'arabizi écrit le dialecte en lettres latines avec des chiffres, comme le 3 pour la lettre ain. Le code-switching désigne le passage d'une langue à une autre dans une même conversation.",
+          "notions": ["tunisien", "arabizi", "code-switching"]
+        },
+        {
+          "numero": 4,
+          "titre": "Langues peu dotées",
+          "texte": "Une langue peu dotée dispose de peu de corpus, d'outils et de modèles. Le transfert d'apprentissage réutilise un modèle entraîné sur une langue mieux dotée. La rétro-traduction crée des données synthétiques en traduisant un texte vers une autre langue puis en revenant.",
+          "notions": ["langue peu dotée", "transfert d'apprentissage", "rétro-traduction"]
+        }
+      ]
+    },
+    {
+      "code": "Ch11",
+      "titre": "Évaluation critique",
+      "diapositives": [
+        {
+          "numero": 1,
+          "titre": "Hallucinations",
+          "texte": "Une hallucination est une information fausse produite par un modèle avec assurance. Un LLM peut inventer une citation, un chiffre ou une référence. Le taux d'hallucination se mesure en vérifiant les affirmations contre les sources.",
+          "notions": ["hallucination", "taux d'hallucination"]
+        },
+        {
+          "numero": 2,
+          "titre": "Biais",
+          "texte": "Un biais est une erreur systématique qui défavorise un groupe ou une langue. L'audit de biais compare les performances entre groupes à contenu égal. Une note automatique peut par exemple favoriser les réponses longues.",
+          "notions": ["biais", "audit de biais"]
+        },
+        {
+          "numero": 3,
+          "titre": "Robustesse",
+          "texte": "La robustesse mesure la stabilité d'un modèle face à de petites variations de l'entrée. Un test d'invariance, ou test INV, vérifie que la sortie ne change pas après une modification sans effet sur le sens. Les fautes de frappe et les paraphrases sont des perturbations classiques.",
+          "notions": ["robustesse", "test d'invariance", "paraphrases"]
+        },
+        {
+          "numero": 4,
+          "titre": "Explicabilité",
+          "texte": "L'explicabilité vise à rendre compréhensible la décision d'un modèle. La méthode LIME approche localement le modèle par un modèle simple. Les valeurs SHAP répartissent la contribution de chaque mot à la prédiction. Une carte de modèle documente l'usage prévu, les données et les limites d'un modèle.",
+          "notions": ["explicabilité", "LIME", "SHAP", "carte de modèle"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+lang,question,reference_answer,student_answer,v1,v2,v3,auto_v1,ungr_v1,auto_v2,ungr_v2,auto_v3,ungr_v3
+fr,Qu'est-ce que « méthode la plus connue » ?,La méthode la plus connue est les K plus proches voisin .,La méthode la plus connue est,"Ce qui est juste : La réponse commence bien avec ""La méthode la plus connue est"", ce qui est pertinent.
+
+Ce qui manque : Il manque le nom de la méthode, qui est ""les K plus proches voisins"" selon la référence donnée.
+
+Ce qui est faux : La note attribuée est incorrecte. En utilisant la grille de notation fournie (20 points), la réponse complète et correcte serait ""La méthode la plus connue est les K plus proches voisins"". Donc, la note devrait être 20/20.","Ce qui est juste : La méthode la plus connue est.
+
+Ce qui manque : ""les K plus proches voisins"".
+
+Ce qui est faux : À vérifier.",Éléments de la référence retrouvés : 1/1.,0,0.6818181818181818,1,0.25,0,0.0
+fr,Qu'est-ce que « Si Y » ?,"Si Y est un graphe, un arbre ou une sortie structurée complexe : Prédiction de la structure 37 Classification des documents Politique L'économie Voyage ....","Si Y est un graphe, un arbre ou une sortie structurée complexe","Ce qui est juste : La réponse inclut les éléments essentiels mentionnés dans la référence, c'est-à-dire ""graphe, arbre ou sortie structurée complexe"".
+Ce qui manque : La réponse ne fournit pas d'exemples spécifiques de ce qu'est un ""Si Y"". Elle ne précise pas comment ces structures sont utilisées dans le contexte de la prédiction de la structure, de la classification des documents, de la politique, de l'économie ou du voyage.
+Ce qui est faux : La note attribuée (13.6/20) semble basée sur une échelle de notation différente de celle utilisée dans la référence (probablement 20 points total). De plus, la réponse ne couvre pas tous les domaines mentionnés dans la référence, comme la politique et l'économie.","Ce qui est juste: Si Y est un graphe, un arbre ou une sortie structurée complexe.
+
+Ce qui manque: Aucun
+
+Ce qui est faux: Aucun","Éléments de la référence retrouvés : 1/2.
+Ce qui manque (d'après la référence) : « Prédiction de la structure 37 Classification des documents Politique L'économie Voyage .... »",0,0.6216216216216216,0,0.2857142857142857,0,0.0
+fr,Qu'est-ce que «  Apprentissage supervisé » ?,"Apprentissage supervisé : Apprentissage sur des exemples connus (étiquetage des données par un oracle/expert), comprenantà lafois lesvaleursd’entréeet desortie.", Apprentissage supervisé : Apprentissage sur des exemples connus,"Ce qui est juste : La réponse de l'étudiant a bien identifié le terme ""Apprentissage supervisé"" et a mentionné qu'il s'agit d'apprentissage sur des exemples connus, ce qui est correct.
+
+Ce qui manque : L'étudiant a omis de mentionner les valeurs d'entrée et la sortie associées à ces exemples, ainsi que l'oracle ou expert qui étiquette les données. Ces éléments sont essentiels pour compléter la définition donnée comme référence.
+
+Ce qui est faux : Il n'y a pas de faits erronés dans la réponse de l'étudiant, mais il manque des détails importants pour fournir une définition complète et précise de l'apprentissage supervisé.","Ce qui est juste: Apprentissage supervisé : Apprentissage sur des exemples connus
+Ce qui manque: les valeurs d'entrée et des sorties
+Ce qui est faux: À la fois les valeurs d'entrée et des sorties","Éléments de la référence retrouvés : 2/3.
+Ce qui manque (d'après la référence) : « comprenantà lafois lesvaleursd’entréeet desortie. »",0,0.6666666666666666,0,0.6,0,0.0
+fr,Qu'est-ce que « document » ?,"Un document est une séquence de N mots désignés par d = (w1,w2,...,wN), où wn est le Nième mot de la séquence.",Un document est une séquence de N mots désignés par d,"Ce qui est juste : La réponse de l'étudiant a bien identifié que le document est une séquence de mots. Il a également mentionné que cette séquence est notée par d.
+
+Ce qui manque : La réponse manque de précision en fournissant seulement la partie d'une définition complète. Elle ne mentionne pas les N mots spécifiques ou le fait que chaque mot est noté par wn.
+
+Ce qui est faux : La réponse n'a pas inclus la précision que chaque mot est noté par wn, et elle ne mentionne pas que la séquence contient exactement N mots.","Ce qui est juste: Un document est une séquence de N mots désignés par d.
+
+Ce qui manque: Aucun
+
+Ce qui est faux: Aucun","Éléments de la référence retrouvés : 2/4.
+Ce qui manque (d'après la référence) : « ... » | « wN) »",0,0.7777777777777778,0,0.4,0,0.0
+fr,Qu'est-ce que « encodeur » ?,"Un encodeur est une partie d’un modèle (souvent dans un autoencodeur) qui transforme des données d’entrée (image, texte, signal…) en une représentation compacte appelée vecteur latent."," Apprentissage supervisé : Apprentissage sur des exemples connus (étiquetage des données par un oracle/expert), comprenantà lafois lesvaleursd’entréeet desortie.","Ce qui est juste : La définition du terme ""encodeur"" est donnée correctement et précise ce qu'est un encodeur dans le contexte d'un autoencodeur.
+
+Ce qui manque : La réponse ne fait pas référence à la transformation des données d'entrée en une représentation compacte appelée vecteur latent, qui est essentielle pour comprendre le rôle exact de l'encodeur dans un autoencodeur.
+
+Ce qui est faux : L'étudiant a mentionné ""Apprentissage supervisé"", mais cela n'a aucun rapport avec la définition donnée de l'encodeur. C'est une technique d'apprentissage automatique différente.","Ce qui est juste : À vérifier.
+
+Ce qui manque : L'étudiant ne mentionne pas ce que signifie ""encodeur"" dans sa réponse.
+
+Ce qui est faux : L'étudiant affirme que l'apprentissage supervisé comprend les valeurs d'entrée et les sorties, ce qui est faux selon la référence. La référence précise que l'apprentissage supervisé comprend les valeurs d'entrée et des étiquettes (sortie attendue).","Éléments de la référence retrouvés : 0/3.
+Ce qui manque (d'après la référence) : « Un encodeur est une partie d’un modèle (souvent dans un autoencodeur) qui transforme des données d’entrée (image » | « texte » | « signal…) en une représentation compacte appelée vecteur latent. »
+Passages non retrouvés dans la référence (à vérifier) : «  Apprentissage supervisé : » | « comprenantà lafois lesvaleursd’entréeet desortie. »",0,0.4838709677419355,0,0.631578947368421,0,0.0
+fr,Qu'est-ce que « méthode la plus connue » ?,La méthode la plus connue est les K plus proches voisin .,"Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins Dans la loi de Zipf, log(fw ) et log(k) sont linéairement liés 29","Ce qui est juste : La référence fournie est correcte et concrète, mentionnant explicitement la méthode des K plus proches voisins comme étant la méthode la plus connue.
+Ce qui manque : La réponse de l'étudiant ne fait aucune référence à la méthode des K plus proches voisins ou à la phrase ""méthode la plus connue"". Elle semble plutôt parler d'une loi statistique (la loi de Zipf) et d'entités les plus fréquentes.
+Ce qui est faux : La réponse de l'étudiant contient des faits erronés ou incohérents. Par exemple, elle affirme que ""Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins"", ce qui n'a aucun sens dans le contexte de la théorie de Zipf. De plus, elle utilise une formule incorrecte pour représenter la relation entre log(fw) et log(k).","Ce qui est juste : À vérifier.
+
+Ce qui manque : Il n'y a rien de manquant dans la réponse de l'étudiant par rapport à la référence donnée.
+
+Ce qui est faux : La réponse de l'étudiant contient des informations qui ne correspondent pas à la référence. Elle mentionne ""Les entités les plus fréquentes"" et ""Dans la loi de Zipf"", qui ne sont pas présents ni dans la question ni dans la réponse donnée. De plus, elle utilise une terminologie différente de celle utilisée dans la référence (K plus proches voisins vs entités les plus fréquentes).","Éléments de la référence retrouvés : 0/1.
+Ce qui manque (d'après la référence) : « La méthode la plus connue est les K plus proches voisin . »
+Passages non retrouvés dans la référence (à vérifier) : « Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins Dans la loi de Zipf » | « log(fw ) » | « log(k) sont linéairement liés 29 »",0,0.6585365853658537,0,0.7222222222222222,0,0.0
+fr,Qu'est-ce que « Notre unique échantillon » ?,"Notre unique échantillon est le suivant : entrées=[2, 3] et sortie=[1].",Chaque processus est représenté dans le système d’exploitation par une structure de données contenant toutes les informations décrivant le contexte d’un processus appelé bloc de contrôle (Process Control Bloc: PCB).,"Ce qui est juste : La réponse de l'étudiant aborde le sujet de manière générale, mentionnant le concept de bloc de contrôle (PCB) qui est lié à l'échantillon spécifique discuté dans la question.
+
+Ce qui manque : La réponse ne répond pas directement à la question posée. Elle ne explique pas ce qu'est ""Notre unique échantillon"" ni ne fournit les informations spécifiques fournies comme exemple dans la référence (entrées=[2, 3] et sortie=[1]).
+
+Ce qui est faux : La réponse n'est pas fausse, mais elle ne répond pas aux exigences de la question. Elle devrait clarifier comment le bloc de contrôle (PCB) est lié à l'échantillon spécifique mentionné dans la référence.","Ce qui est juste : 
+- ""Chaque processus est représenté dans le système d'exploitation par une structure de données contenant toutes les informations décrivant le contexte d'un processus appelé bloc de contrôle (Process Control Bloc: PCB).""
+
+Ce qui manque :
+- Aucun élément manquant dans la réponse de l'étudiant.
+
+Ce qui est faux :
+- ""Notre unique échantillon"" n'est pas mentionné dans la référence donnée.","Éléments de la référence retrouvés : 0/2.
+Ce qui manque (d'après la référence) : « Notre unique échantillon est le suivant : » | « entrées=[2, 3] et sortie=[1]. »
+Passages non retrouvés dans la référence (à vérifier) : « Chaque processus est représenté dans le système d’exploitation par une structure de données contenant toutes les informations décrivant le contexte d’un processus appelé bloc de contrôle (Process Control Bloc: » | « PCB). »",0,0.7,0,0.09523809523809523,0,0.0
+fr,Qu'est-ce que «  Apprentissage supervisé » ?," Apprentissage supervisé : Apprentissage sur des exemples connus (étiquetage des données par un oracle/expert), comprenantà lafois lesvaleursd’entréeet desortie.",La méthode la plus connue est les K plus proches voisin .,"Ce qui est juste : La réponse a mentionné une méthode d'apprentissage supervisé, cependant elle ne fournit pas une définition précise ou complète de l'apprentissage supervisé.
+Ce qui manque : La réponse manque de fournir une définition claire et complète de l'apprentissage supervisé. Elle devrait inclure des détails sur l'importance des valeurs d'entrée et de sortie étiquetées par un oracle/expert, ainsi que sur les méthodes courantes comme l'apprentissage par les k plus proches voisins.
+Ce qui est faux : La réponse indique incorrectement que ""les K plus proches voisins"" est la méthode la plus connue d'apprentissage supervisé. En réalité, l'apprentissage par les k plus proches voisins est une technique d'apprentissage non supervisé. L'apprentissage supervisé comprend également des techniques comme l'apprentissage par régression, l'apprentissage par descente de","Ce qui est juste : 
+- ""Apprentissage supervisé : Apprentissage sur des exemples connus (étiquetage des données par un oracle/expert), comprenantà lafois les valeurs d'entrée et des sorties.""
+
+Ce qui manque :
+- Aucun élément manquant dans la réponse de l'étudiant.
+
+Ce qui est faux :
+- ""La méthode la plus connue est les K plus proches voisins."" - Cet extrait n'est pas dans la référence donnée.","Éléments de la référence retrouvés : 0/3.
+Ce qui manque (d'après la référence) : « Apprentissage supervisé : » | « Apprentissage sur des exemples connus (étiquetage des données par un oracle/expert) » | « comprenantà lafois lesvaleursd’entréeet desortie. »
+Passages non retrouvés dans la référence (à vérifier) : « La méthode la plus connue est les K plus proches voisin . »",0,0.5384615384615384,0,0.35,0,0.0
+fr,Qu'est-ce que « Ces règles » ?,Ces règles sont exhaustives et mutuellement exclusives (pas d’ambiguité).,"Apprentissage supervisé : Apprentissage sur des exemples connus (étiquetage des données par un oracle/expert), comprenantà lafois lesvaleursd’entréeet desortie.","Ce qui est juste : La réponse de l'étudiant a bien évoqué le concept de règles, mais elle ne répond pas à la question posée.
+
+Ce qui manque : La réponse de l'étudiant aborde le sujet de l'apprentissage supervisé, mais il n'y a aucune référence ou lien avec la question initiale concernant ""Ces règles"". Il manque une explication sur ce qu'entend par ces règles et comment elles sont exhaustives et mutuellement exclusives.
+
+Ce qui est faux : La réponse de l'étudiant contient des informations incohérentes avec la question posée. Elle parle de règles dans le contexte de l'apprentissage supervisé, alors que la question se réfère spécifiquement aux règles généralement utilisées en linguistique et en traitement du langage naturel. De plus, les détails fournis sur l'apprentissage supervisé ne sont pas pertinents pour répondre à la question posée.","Ce qui est juste : À vérifier.
+
+Ce qui manque : La réponse de l'étudiant ne fait aucune référence aux règles mentionnées dans la référence fournie.
+
+Ce qui est faux : La réponse de l'étudiant contient des informations incohérentes avec la référence. Elle parle d'apprentissage supervisé et de valeurs d'entrée et de sortie, sans aucune référence aux règles exhaustives et mutuellement exclusives mentionnées dans la référence.","Éléments de la référence retrouvés : 0/1.
+Ce qui manque (d'après la référence) : « Ces règles sont exhaustives et mutuellement exclusives (pas d’ambiguité). »
+Passages non retrouvés dans la référence (à vérifier) : « Apprentissage supervisé : » | « Apprentissage sur des exemples connus (étiquetage des données par un oracle/expert) » | « comprenantà lafois lesvaleursd’entréeet desortie. »",0,0.7021276595744681,0,0.631578947368421,0,0.0
+fr,Qu'est-ce que « Nos poids initiaux seront les suivants » ?,"Nos poids initiaux seront les suivants : w1 = 0,11, w2 = 0,21, w3 = 0,12, w4 = 0,08 w5 = 0,14 et w6 = 0,15 22 Ensemble de données Notre ensemble de données comporte un échantillon avec deux entrées et une sortie .","Si Y est un graphe, un arbre ou une sortie structurée complexe : Prédiction de la structure 37 Classification des documents Politique L'économie Voyage ....","Ce qui est faux: La réponse de l'étudiant ne répond pas à la question posée. Elle ne explique pas ce que signifie ""Nos poids initiaux seront les suivants"" en se basant sur les données fournies.
+
+Ce qui manque: Il manque une explication détaillée sur ce que signifie exactement cette phrase dans le contexte du cours de NLP. Il faudrait expliquer comment ces poids initiaux sont utilisés dans le modèle, leur importance et comment ils sont généralement initialisés dans le cadre d'un apprentissage automatique.
+
+Ce qui est juste: La réponse de l'étudiant semble être une liste de sujets liés à l'apprentissage automatique et à la classification de documents, mais elle n'a aucun rapport avec la question posée.","Ce qui est juste : À vérifier.
+
+Ce qui manque : La question demandait d'expliquer ce que signifiait ""Nos poids initiaux seront les suivants"", mais la réponse fournie ne répond pas à cette question. Elle parle plutôt de différents domaines de classification et de prédiction, sans fournir d'explication sur les poids initiaux.
+
+Ce qui est faux : La réponse fournie contient des informations incohérentes avec la question posée. Elle ne fait aucune référence aux poids initiaux mentionnés dans la référence donnée.","Éléments de la référence retrouvés : 0/9.
+Ce qui manque (d'après la référence) : « Nos poids initiaux seront les suivants : » | « w1 = 0 » | « w2 = 0 »
+Passages non retrouvés dans la référence (à vérifier) : « Si Y est un graphe, un arbre ou une sortie structurée complexe : »",0,0.775,0,0.6551724137931034,0,0.0
+fr,Qu'est-ce que «  Les techniques inductives » ?, Les techniques inductives : une phase d’apprentissage (phase d’induction ) permet d’élaborer un modèle qui résume en quelque sorte les relationsentrelesvariables et qui ensuite peut être appliquer à des nouvelles données pourendéduireuneclassification(déduction)., Les techniques inductives : une phase d’apprentissage (phase d’induction ) permet d’élaborer un modèle qui,"Ce qui est juste : La réponse couvre bien la première partie de la définition, mentionnant que les techniques inductives sont une phase d'apprentissage.
+
+Ce qui manque : La réponse manque de préciser ce qu'est précisément un modèle qui est élaboré. Elle ne mentionne pas clairement comment ce modèle résume les relations entre les variables.
+
+Ce qui est faux : La réponse indique que le modèle peut être appliqué à des nouvelles données pour déduire une classification. Cependant, la référence fournie indique que c'est l'autre manière inverse : d'appliquer le modèle aux nouvelles données pour déduire une classification. Il semble y avoir une confusion dans la réponse de l'étudiant concernant la direction de l'application du modèle.","Ce qui est juste : 
+ Les techniques inductives : une phase d’apprentissage (phase d'induction) permet d'élaborer un modèle qui résume en quelque sorte les relations entre les variables et qui ensuite peut être appliqué à des nouvelles données pour déduire une classification (déduction).
+
+Ce qui manque :
+- Aucune information sur ce que sont les techniques inductives.
+
+Ce qui est faux :
+- La phrase ""qui résume en quelque sorte les relations entre les variables"" est exacte selon la référence.
+- La phrase ""et qui ensuite peut être appliqué à des nouvelles données pour déduire une classification (déduction)"" est également exacte selon la référence.","Éléments de la référence retrouvés : 2/3.
+Ce qui manque (d'après la référence) : « qui ensuite peut être appliquer à des nouvelles données pourendéduireuneclassification(déduction). »",0,0.6511627906976745,0,0.45652173913043476,0,0.0
+fr,Qu'est-ce que « Notre unique échantillon » ?,"Notre unique échantillon est le suivant : entrées=[2, 3] et sortie=[1].",Notre unique échantillon est le,"Ce qui est juste : La réponse commence correctement en mentionnant ""Notre unique échantillon est le"", ce qui est pertinent au contexte donné.
+
+Ce qui manque : La réponse manque d'informations supplémentaires sur les entrées et la sortie spécifiques fournis (entrées=[2, 3] et sortie=[1]). Il serait utile de fournir ces détails pour compléter la réponse.
+
+Ce qui est faux : La note attribuée de 13.2/20 semble basée sur une échelle de notation qui n'est pas clairement définie dans le contexte du problème. De plus, la note semble trop élevée pour une réponse partielle qui ne complète pas la phrase donnée. Une note plus réfléchie et adaptée à la quantité de contenu manquant pourrait être plus appropriée.","Ce qui est juste: Notre unique échantillon est le.
+
+Ce qui manque: À vérifier.
+
+Ce qui est faux: À vérifier.","Éléments de la référence retrouvés : 1/2.
+Ce qui manque (d'après la référence) : « entrées=[2, 3] et sortie=[1]. »",0,0.8536585365853658,0,0.0,0,0.0
+fr,Qu'est-ce que « Caractéristiques dynamiques » ?,"Caractéristiques dynamiques sont : Priorité, environnement d’exécution...",Arborescence des processus Les processus sont organisés sous forme d’une arborescence ou chaque processus a un seul père et peut avoir plusieurs fils.,"Ce qui est faux: La réponse ne concerne pas les caractéristiques dynamiques. Elle parle plutôt de l'arborescence des processus, ce qui n'est pas lié directement aux caractéristiques dynamiques mentionnées dans la question.
+
+Ce qui manque: La réponse devrait expliquer ce qu'est exactement une ""caractéristique dynamique"" et comment elle est liée à la priorité et l'environnement d'exécution. De plus, elle devrait mentionner les éléments spécifiques comme la priorité et l'environnement d'exécution.
+
+Ce qui est juste: La réponse donne une bonne définition de l'arborescence des processus, ce qui est pertinent pour comprendre le contexte de la question. Cependant, elle ne répond pas aux exigences de la question sur les caractéristiques dynamiques.","Ce qui est juste : À vérifier.
+
+Ce qui manque : À vérifier.
+
+Ce qui est faux : Le texte de la réponse contient des informations incohérentes avec la question posée. La réponse ne fait aucune référence aux caractéristiques dynamiques mentionnées dans la référence. Elle parle plutôt d'arborescence des processus, ce qui n'est pas lié directement à la question sur les caractéristiques dynamiques.","Éléments de la référence retrouvés : 0/2.
+Ce qui manque (d'après la référence) : « Caractéristiques dynamiques sont : » | « Priorité, environnement d’exécution... »
+Passages non retrouvés dans la référence (à vérifier) : « Arborescence des processus Les processus sont organisés sous forme d’une arborescence » | « chaque processus a un seul père » | « peut avoir plusieurs fils. »",0,0.5789473684210527,0,0.625,0,0.0
+fr,Qu'est-ce que «  Les techniques inductives » ?, Les techniques inductives : une phase d’apprentissage (phase d’induction ) permet d’élaborer un modèle qui résume en quelque sorte les relationsentrelesvariables et qui ensuite peut être appliquer à des nouvelles données pourendéduireuneclassification(déduction).,"Caractéristiques dynamiques sont : Priorité, environnement d’exécution...","Ce qui est faux: La réponse ne répond pas à la question posée. Elle ne mentionne pas les techniques inductives ni leur rôle dans l'apprentissage automatique.
+
+Ce qui manque: La réponse manque de décrire clairement ce qu'implique le terme ""techniques inductives"" et comment elles fonctionnent dans le processus d'apprentissage automatique. Elle devrait expliquer comment ces techniques permettent d'élaborer un modèle basé sur des exemples observés et comment ce modèle peut être utilisé pour prédire ou classifier des données nouvelles.
+
+Ce qui est juste: La référence fournie contient des informations pertinentes sur les techniques inductives, mais elle n'est pas utilisée dans la réponse donnée par l'étudiant.","Ce qui est juste : À vérifier.
+
+Ce qui manque : La réponse de l'étudiant ne mentionne aucune information concernant les techniques inductives.
+
+Ce qui est faux : La réponse de l'étudiant affirme que les caractéristiques dynamiques sont la priorité et l'environnement d'exécution, ce qui n'est pas correctement lié aux informations fournies dans la référence. La référence parle plutôt de techniques inductives et de leur rôle dans l'apprentissage et la déduction.","Éléments de la référence retrouvés : 1/3.
+Ce qui manque (d'après la référence) : « une phase d’apprentissage (phase d’induction ) permet d’élaborer un modèle qui résume en quelque sorte les relationsentrelesvariables » | « qui ensuite peut être appliquer à des nouvelles données pourendéduireuneclassification(déduction). »
+Passages non retrouvés dans la référence (à vérifier) : « Priorité, environnement d’exécution... »",0,0.6585365853658537,0,0.45,0,0.0
+fr,Qu'est-ce que « Nos poids initiaux seront les suivants » ?,"Nos poids initiaux seront les suivants : w1 = 0,11, w2 = 0,21, w3 = 0,12, w4 = 0,08 w5 = 0,14 et w6 = 0,15 22 Ensemble de données Notre ensemble de données comporte un échantillon avec deux entrées et une sortie .","Nos poids initiaux seront les suivants : w1 = 0,11, w2 = 0,21, w3 = 0,12, w4 = 0,08 w5 = 0,14","Ce qui est juste : La réponse du texte est correcte en ce qu'elle identifie les poids initiaux comme étant w1 à w5.
+Ce qui manque : Il manque le poids w6 dans la liste des poids initiaux. De plus, il serait utile d'ajouter une explication sur ce que signifient ces poids initiaux dans le contexte de l'apprentissage automatique.
+Ce qui est faux : La note attribuée est incorrecte. En considérant que la réponse manque un poids (w6) et ne fournit pas d'explications supplémentaires, je dirais que la note devrait être révisée. Une note plus juste serait de 10/20.","Ce qui est juste: 
+Nos poids initiaux seront les suivants : w1 = 0,11, w2 = 0,21, w3 = 0,12, w4 = 0,08 w5 = 0,14
+
+Ce qui manque:
+Aucun
+
+Ce qui est faux:
+À vérifier.","Éléments de la référence retrouvés : 7/9.
+Ce qui manque (d'après la référence) : « 15 22 Ensemble de données Notre ensemble de données comporte un échantillon avec deux entrées » | « une sortie . »",0,0.7142857142857143,0,0.2,0,0.0
+fr,Qu'est-ce que « entités les plus fréquentes » ?,"Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins Dans la loi de Zipf, log(fw ) et log(k) sont linéairement liés 29",Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins,"Ce qui est juste : La réponse de l'étudiant a bien identifié une partie importante des entités les plus fréquentes, c'est-à-dire qu'elles sont beaucoup plus fréquentes que les moins fréquentes.
+
+Ce qui manque : La réponse ne complète pas complètement la définition demandée. Elle ne mentionne pas explicitement ce qui fait référence à ces entités les plus fréquentes, ni explique comment elles sont définies ou utilisées dans le contexte de la loi de Zipf.
+
+Ce qui est faux : La réponse n'a pas mentionné la loi de Zipf, qui est une référence cruciale dans le contexte de cette question. Elle ne fournit pas d'informations sur comment ces entités sont déterminées ou utilisées dans le cadre de la théorie de Zipf.","Ce qui est juste : 
+- Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins
+
+Ce qui manque :
+- Aucun
+
+Ce qui est faux :
+- Aucun","Éléments de la référence retrouvés : 1/3.
+Ce qui manque (d'après la référence) : « log(fw ) » | « log(k) sont linéairement liés 29 »",0,0.7333333333333333,0,0.3333333333333333,0,0.0
+fr,Qu'est-ce que « Si Y » ?,"Si Y est un graphe, un arbre ou une sortie structurée complexe : Prédiction de la structure 37 Classification des documents Politique L'économie Voyage ....", Les techniques inductives : une phase d’apprentissage (phase d’induction ) permet d’élaborer un modèle qui résume en quelque sorte les relationsentrelesvariables et qui ensuite peut être appliquer à des nouvelles données pourendéduireuneclassification(déduction).,"Ce qui est faux: La réponse ne concerne pas spécifiquement ""Si Y"" comme question posée. Elle parle plutôt de techniques inductives généralement utilisées en apprentissage automatique.
+
+Ce qui manque: La réponse devrait clarifier comment ""Si Y"" est utilisé dans le contexte de prédiction de structures complexes comme graphes, arbres ou sorties structurées. Elle devrait également mentionner comment ""Si Y"" est lié aux différents domaines mentionnés dans la référence.
+
+Ce qui est juste: La réponse fait référence aux techniques d'apprentissage automatique, ce qui est pertinent pour comprendre comment ""Si Y"" pourrait être implémenté. Cependant, elle ne répond pas directement à la question sur ce qu'est ""Si Y"".","Ce qui est juste : Aucun point correct dans la réponse de l'étudiant.
+
+Ce qui manque : La réponse de l'étudiant ne mentionne pas du tout la notion de ""Si Y"" dans la référence donnée.
+
+Ce qui est faux : La réponse de l'étudiant affirme que ""Si Y"" est lié à des techniques inductives, ce qui est faux selon la référence qui ne fait aucune allusion aux techniques inductives. De plus, la réponse ne fait aucune référence au concept de ""Si Y"" décrit dans la référence.","Éléments de la référence retrouvés : 0/2.
+Ce qui manque (d'après la référence) : « Si Y est un graphe, un arbre ou une sortie structurée complexe : » | « Prédiction de la structure 37 Classification des documents Politique L'économie Voyage .... »
+Passages non retrouvés dans la référence (à vérifier) : «  Les techniques inductives : » | « une phase d’apprentissage (phase d’induction ) permet d’élaborer un modèle qui résume en quelque sorte les relationsentrelesvariables » | « qui ensuite peut être appliquer à des nouvelles données pourendéduireuneclassification(déduction). »",0,0.8536585365853658,0,0.7333333333333333,0,0.0
+fr,Qu'est-ce que « Ces règles » ?,Ces règles sont exhaustives et mutuellement exclusives (pas d’ambiguité).,Ces règles sont exhaustives,"Ce qui est juste : La réponse de l'étudiant a mentionné ""Ces règles sont exhaustives"", ce qui est une partie correcte de la définition donnée.
+Ce qui manque : La réponse manque de préciser que ces règles sont également mutuellement exclusives, ce qui est crucial pour compléter la description complète des règles.
+Ce qui est faux : La note attribuée de 13.9/20 semble basée sur une échelle de 20 points, mais n'a pas été fournie clairement. De plus, la réponse de l'étudiant ne couvre pas la totalité de la définition donnée, donc une note plus faible pourrait être appropriée si elle était basée sur une échelle standard.","Ce qui est juste : Ces règles sont exhaustives
+Ce qui manque : Pas d'ambigüité
+Ce qui est faux : Ces règles sont mutuellement exclusives",Éléments de la référence retrouvés : 1/1.,0,0.7857142857142857,0,0.0,0,0.0
+fr,Qu'est-ce que « entités les plus fréquentes » ?,"Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins Dans la loi de Zipf, log(fw ) et log(k) sont linéairement liés 29",Les entrées sont multipliées par des coefficients de pondération ; les résultats sont ensuite transmis à la couche suivante.,"Ce qui est faux: Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins dans la loi de Zipf, log(fw ) et log(k) sont linéairement liés. 
+
+Ce qui manque: La réponse ne explique pas ce qu'entrentre ""les entités les plus fréquentes"". Elle devrait mentionner que ces termes sont les mots ou noms propres qui apparaissent le plus souvent dans un corpus de texte.
+
+Ce qui est juste: La note attribuée de 0.5/20 reflète bien que la réponse fournie ne répond pas à la question posée. Elle ne fait aucun lien avec les entités les plus fréquentes et la loi de Zipf.","Ce qui est juste : À vérifier.
+
+Ce qui manque : Il n'y a aucune information sur les ""entités les plus fréquentes"" dans la réponse donnée. La question demande ce qu'est cette notion, mais la réponse ne répond pas à cela.
+
+Ce qui est faux : La réponse contient des informations inexactes ou non pertinentes. Elle parle de ""entrées multipliées par des coefficients de pondération"", ce qui n'est pas lié aux entités les plus fréquentes mentionnées dans la question. De plus, elle fait référence à une ""couche suivante"", ce qui n'est pas mentionné dans la référence.","Éléments de la référence retrouvés : 0/3.
+Ce qui manque (d'après la référence) : « Les entités les plus fréquentes sont beaucoup plus fréquentes que les moins Dans la loi de Zipf » | « log(fw ) » | « log(k) sont linéairement liés 29 »
+Passages non retrouvés dans la référence (à vérifier) : « les résultats sont ensuite transmis à la couche suivante. »",0,0.625,0,0.5454545454545454,0,0.0
+fr,Qu'est-ce que « entrées » ?,Les entrées sont multipliées par des coefficients de pondération ; les résultats sont ensuite transmis à la couche suivante.,Ces règles sont exhaustives et mutuellement exclusives (pas d’ambiguité).,"Ce qui est juste : La réponse de l'étudiant explique comment les entrées sont utilisées dans le processus de traitement du langage naturel, ce qui est pertinent.
+
+Ce qui manque : La réponse ne répond pas directement à la question posée, ""Qu'est-ce que « entrées » ?"". Elle ne fournit pas une définition ou une explication claire de ce qu'entend par ""entrées"" dans le contexte de l'apprentissage automatique et du traitement du langage naturel.
+
+Ce qui est faux : La réponse indique que ces règles sont exhaustives et mutuellement exclusives, ce qui n'est pas exact. En réalité, les entrées peuvent être combinées et interprétées de différentes façons selon le contexte et le modèle spécifique utilisé. De plus, la mention de ""pas d'ambigüité"" est inexacte dans le contexte de la NLP, où l'ambiguïté est souvent un élément clé du travail.","Ce qui est juste : À vérifier.
+
+Ce qui manque : La réponse de l'étudiant ne mentionne pas du tout ce qui est donné en référence, c'est-à-dire les entrées multipliées par des coefficients de pondération et les résultats transmis à la couche suivante.
+
+Ce qui est faux : La réponse de l'étudiant affirme que ces règles sont exhaustives et mutuellement exclusives, ce qui est faux. La référence ne fait aucune allusion à l'exhaustivité ni à l'absence d'ambiguïté.","Éléments de la référence retrouvés : 0/2.
+Ce qui manque (d'après la référence) : « Les entrées sont multipliées par des coefficients de pondération ; » | « les résultats sont ensuite transmis à la couche suivante. »
+Passages non retrouvés dans la référence (à vérifier) : « Ces règles sont exhaustives et mutuellement exclusives (pas d’ambiguité). »",0,0.7959183673469388,0,0.3157894736842105,0,0.0
+fr,Qu'est-ce que « encodeur » ?,"Un encodeur est une partie d’un modèle (souvent dans un autoencodeur) qui transforme des données d’entrée (image, texte, signal…) en une représentation compacte appelée vecteur latent.",Un encodeur est une partie d’un modèle (souvent dans un autoencodeur) qui transforme,"Ce qui est juste : La réponse couvre la définition générale d'un encodeur et mentionne qu'il est souvent utilisé dans un autoencodeur, ce qui est correct.
+
+Ce qui manque : La réponse manque de préciser que l'encodeur transforme les données d'entrée en un vecteur latent compact. Cela est essentiel pour compléter la description complète de ce qu'est un encodeur.
+
+Ce qui est faux : Il n'y a pas de fausses informations dans la réponse fournie. Toutefois, si on ajoutait la précision sur le vecteur latent, cela pourrait améliorer la clarté globale de la réponse.","Ce qui est juste: Un encodeur est une partie d’un modèle (souvent dans un autoencodeur) qui transforme.
+
+Ce qui manque: des données d'entrée (image, texte, signal...).
+
+Ce qui est faux: nulle part.","Éléments de la référence retrouvés : 1/3.
+Ce qui manque (d'après la référence) : « texte » | « signal…) en une représentation compacte appelée vecteur latent. »",0,0.5862068965517241,0,0.09090909090909091,0,0.0
+fr,Qu'est-ce que « Caractéristiques dynamiques » ?,"Caractéristiques dynamiques sont : Priorité, environnement d’exécution...",Caractéristiques dynamiques sont :,"Ce qui est juste: La réponse fournie par l'étudiant est assez proche du contenu demandé, mentionnant les caractéristiques dynamiques comme ""Priorité"" et ""environnement d'exécution"". Cependant, il manque l'explication ou la définition des caractéristiques dynamiques.
+
+Ce qui manque: Il serait utile d'inclure une explication sur ce qu'est exactement une caractéristique dynamique, ainsi que des détails plus précis sur ces deux éléments spécifiques (priorité et environnement d'exécution). 
+
+Ce qui est faux: Il n'y a pas de faits erronés dans la réponse donnée, mais elle ne complète pas complètement la question posée.","Ce qui est juste: Caractéristiques dynamiques sont : Priorité, environnement d'exécution...
+
+Ce qui manque: À vérifier.
+
+Ce qui est faux: À vérifier.","Éléments de la référence retrouvés : 1/2.
+Ce qui manque (d'après la référence) : « Priorité, environnement d’exécution... »",0,0.7058823529411765,0,0.0,0,0.0
+fr,Qu'est-ce que « document » ?,"Un document est une séquence de N mots désignés par d = (w1,w2,...,wN), où wn est le Nième mot de la séquence.","Nos poids initiaux seront les suivants : w1 = 0,11, w2 = 0,21, w3 = 0,12, w4 = 0,08 w5 = 0,14 et w6 = 0,15 22 Ensemble de données Notre ensemble de données comporte un échantillon avec deux entrées et une sortie .","Ce qui est faux: La réponse de l'étudiant contient des informations sur des poids initiaux pour un document, mais ces poids ne sont pas liés à la définition du document donnée dans la question. De plus, elle mentionne un ensemble de données qui n'est pas pertinent pour cette question.
+
+Ce qui manque: La réponse de l'étudiant ne répond pas à la question posée. Elle devrait expliquer ce qu'est un document en utilisant la définition fournie dans la référence, sans introduire des éléments inutiles comme les poids initiaux ou l'ensemble de données.
+
+Ce qui est juste: La réponse de l'étudiant a reçu une note de 0.0/20, ce qui indique qu'elle n'a pas donné de réponse pertinente à la question posée.","Ce qui est juste : À vérifier.
+
+Ce qui manque : La définition du document n'est pas donnée dans la réponse de l'étudiant. De plus, il y a une confusion entre la définition du document et la présentation des poids initiaux.
+
+Ce qui est faux : La réponse contient des informations incohérentes et non pertinentes par rapport à la question posée. Elle ne répond pas au document comme défini dans la référence. De plus, elle présente des poids initiaux sans lien avec la définition du document.","Éléments de la référence retrouvés : 0/4.
+Ce qui manque (d'après la référence) : « Un document est une séquence de N mots désignés par d = (w1 » | « ... » | « wN) »
+Passages non retrouvés dans la référence (à vérifier) : « Nos poids initiaux seront les suivants : » | « 15 22 Ensemble de données Notre ensemble de données comporte un échantillon avec deux entrées » | « une sortie . »",0,0.5714285714285714,0,0.6190476190476191,0,0.0
+fr,Qu'est-ce que « entrées » ?,Les entrées sont multipliées par des coefficients de pondération ; les résultats sont ensuite transmis à la couche suivante.,Les entrées sont multipliées par des coefficients de pondération,"Ce qui est juste: La réponse de l'étudiant a bien identifié une partie importante du processus, c'est-à-dire la multiplication des entrées par des coefficients de pondération.
+
+Ce qui manque: La réponse manque d'expliquer ce qu'il en est ensuite. Elle ne mentionne pas que les résultats sont ensuite transmis à la couche suivante, ce qui est crucial pour comprendre le flux de données dans le modèle.
+
+Ce qui est faux: La note attribuée (13.1/20) semble basée sur une échelle de 20 points, mais n'a pas fourni de détails sur comment elle a été attribuée. Cependant, il semble que la réponse manque de précision et de complétude pour obtenir une note plus élevée.","Ce qui est juste: Les entrées sont multipliées par des coefficients de pondération.
+
+Ce qui manque: Les résultats sont ensuite transmis à la couche suivante.
+
+Ce qui est faux: À vérifier.","Éléments de la référence retrouvés : 1/2.
+Ce qui manque (d'après la référence) : « les résultats sont ensuite transmis à la couche suivante. »",0,0.7096774193548387,0,0.0,0,0.0

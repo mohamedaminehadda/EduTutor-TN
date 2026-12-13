@@ -1,0 +1,29 @@
+{
+  "origine": "Exemples générés par IA pour vérifier le code. Ce ne sont PAS des annotations humaines.",
+  "questions": [
+    { "question": "À quoi sert le jeu de test ?", "langue": "fr", "attendues": ["Ch1-3"] },
+    { "question": "Comment l'algorithme BPE construit-il les sous-mots ?", "langue": "fr", "attendues": ["Ch2-4"] },
+    { "question": "Qu'est-ce qu'un acte de langage ?", "langue": "fr", "attendues": ["Ch4-3"] },
+    { "question": "Que fait le modèle Skip-gram ?", "langue": "fr", "attendues": ["Ch5-3"] },
+    { "question": "Pourquoi les RNN souffrent-ils sur les longues séquences ?", "langue": "fr", "attendues": ["Ch6-3"] },
+    { "question": "Quel est le rôle de l'encodage positionnel ?", "langue": "fr", "attendues": ["Ch6-5"] },
+    { "question": "Comment BERT est-il préentraîné ?", "langue": "fr", "attendues": ["Ch7-1"] },
+    { "question": "Que contrôle la température pendant la génération ?", "langue": "fr", "attendues": ["Ch7-2"] },
+    { "question": "Quand faut-il valider un LLM-juge ?", "langue": "fr", "attendues": ["Ch8-3"] },
+    { "question": "Que signifie rappel@5 ?", "langue": "fr", "attendues": ["Ch9-4"] },
+    { "question": "Qu'est-ce qu'une langue peu dotée ?", "langue": "fr", "attendues": ["Ch10-4"] },
+    { "question": "Que permet la méthode LIME ?", "langue": "fr", "attendues": ["Ch11-4"] },
+    { "question": "ما هو الانتباه في النماذج ؟", "langue": "ar", "attendues": ["Ch6-4"] },
+    { "question": "ما هي المتانة ؟", "langue": "ar", "attendues": ["Ch11-3"] },
+    { "question": "ما هو التضمين ؟", "langue": "ar", "attendues": ["Ch5-4"] },
+    { "question": "ما هو الامتناع عن الإجابة ؟", "langue": "ar", "attendues": ["Ch9-4"] },
+    { "question": "شنوة الفرق بين التقطيع و التطبيع ؟", "langue": "tn", "attendues": ["Ch2-1", "Ch2-2"] },
+    { "question": "chnowa el TF-IDF ?", "langue": "tn", "attendues": ["Ch5-2"] },
+    { "question": "شنوة هي الهلوسة متاع LLM ؟", "langue": "tn", "attendues": ["Ch11-1"] },
+    { "question": "kifech na3mlou BM25 ?", "langue": "tn", "attendues": ["Ch9-2"] },
+    { "question": "Quel temps fera-t-il demain à Tunis ?", "langue": "fr", "attendues": [] },
+    { "question": "Qui a gagné la coupe du monde ?", "langue": "fr", "attendues": [] },
+    { "question": "ما هو أفضل هاتف ؟", "langue": "ar", "attendues": [] },
+    { "question": "chnowa akhir match mta3 el taraji ?", "langue": "tn", "attendues": [] }
+  ]
+}

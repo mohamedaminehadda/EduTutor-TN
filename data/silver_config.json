@@ -1,0 +1,12 @@
+{
+  "commentaire": "Réglages Silver. Les seuils sont choisis sur le jeu dev uniquement (npm run evaluer:silver -- regler), jamais sur test.",
+  "rrfK": 60,
+  "seuilDense": 0.83,
+  "ecartSource": 0.02,
+  "notation": {
+    "cachee": 8,
+    "epoques": 400,
+    "tauxApprentissage": 0.01,
+    "decroissance": 0.001
+  }
+}

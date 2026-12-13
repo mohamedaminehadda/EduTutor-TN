@@ -1,0 +1,19 @@
+{
+  "origine": "Questions de paraphrase SYNTHÉTIQUES (peu de mots communs avec le cours) rédigées par un assistant IA. Ce ne sont PAS des annotations humaines. Jeu test gelé : ne sert jamais à choisir un seuil.",
+  "questions": [
+    { "question": "Comment transformer un texte en vecteur en comptant les mots ?", "langue": "fr", "attendues": ["Ch5-1"] },
+    { "question": "Pourquoi un mot très courant reçoit-il peu d'importance dans la représentation ?", "langue": "fr", "attendues": ["Ch5-2"] },
+    { "question": "Comment savoir si un modèle de langage est surpris par un texte ?", "langue": "fr", "attendues": ["Ch6-2"] },
+    { "question": "Comment une machine comprend-elle qu'un pronom renvoie à une personne citée avant ?", "langue": "fr", "attendues": ["Ch4-4"] },
+    { "question": "Comment vérifier qu'une note automatique ne favorise pas une langue ?", "langue": "fr", "attendues": ["Ch11-2"] },
+    { "question": "Que faire quand on n'a presque pas de données pour une langue ?", "langue": "fr", "attendues": ["Ch10-4"] },
+    { "question": "Comment tester qu'un modèle reste stable quand on fait une faute de frappe ?", "langue": "fr", "attendues": ["Ch11-3"] },
+    { "question": "كيف يقرأ النموذج الجملة من الاتجاهين ؟", "langue": "ar", "attendues": ["Ch7-1"] },
+    { "question": "ما معنى أن يقرر النظام عدم الإجابة ؟", "langue": "ar", "attendues": ["Ch9-4"] },
+    { "question": "chnowa y3ni yfassar el modèle el décision mta3ou ?", "langue": "tn", "attendues": ["Ch11-4"] },
+    { "question": "Comment réparer un pneu crevé ?", "langue": "fr", "attendues": [] },
+    { "question": "Qui est le président de la Tunisie ?", "langue": "fr", "attendues": [] },
+    { "question": "ما هي وصفة الكسكسي ؟", "langue": "ar", "attendues": [] },
+    { "question": "kifech nraba7 fil loto ?", "langue": "tn", "attendues": [] }
+  ]
+}

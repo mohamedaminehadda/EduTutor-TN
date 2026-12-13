@@ -1,0 +1,4 @@
+grader,"rho(longueur, note prédite)","rho(longueur, erreur signée)",Δ pad (moy ± std graines),p Wilcoxon pad,% |Δ pad| > 1 pt,Δ dup (moy ± std graines),p Wilcoxon dup
+Bronze TF-IDF + seuil,-0.475,-0.022,-5.19 ± 0.09,0.0022,50.0,-0.01 ± 0.00,0.271
+Features sans longueur,-0.417,0.231,-5.41 ± 0.27,0.0001,54.2,-0.11 ± 0.01,0.3155
+Features complet,-0.6,0.105,-6.20 ± 0.06,0.0,62.5,-0.54 ± 0.03,0.0

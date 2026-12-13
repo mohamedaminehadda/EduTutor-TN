@@ -1,0 +1,4 @@
+mode,seuil,rappel@5,MRR,faux_refus(test),abst_correcte(test)
+lexical,0.15,0.667,0.512,0.417,1.0
+dense,0.836,0.833,0.706,0.167,0.667
+hybrid,0.828,0.75,0.587,0.083,0.667

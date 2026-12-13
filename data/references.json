@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ref-tokenisation",
+    "chapitre": "Ch2",
+    "notion": "tokenisation",
+    "question": "Qu'est-ce que la tokenisation ?",
+    "reference": "La tokenisation découpe un texte en unités appelées tokens, qui peuvent être des mots, des ponctuations ou des sous-mots.",
+    "motsCles": ["découpe|segmente|divise|sépare|coupe", "texte|phrase", "token|unité|mot"]
+  },
+  {
+    "id": "ref-lemmatisation",
+    "chapitre": "Ch2",
+    "notion": "lemmatisation",
+    "question": "Quelle est la différence entre la lemmatisation et la racinisation ?",
+    "reference": "La lemmatisation ramène un mot à sa forme de dictionnaire, le lemme. La racinisation coupe seulement les suffixes, sans garantir un vrai mot : elle est plus rapide mais moins précise.",
+    "motsCles": ["lemme|dictionnaire", "suffixe", "rapide", "précise"]
+  },
+  {
+    "id": "ref-coreference",
+    "chapitre": "Ch4",
+    "notion": "coréférence",
+    "question": "Qu'est-ce que la coréférence ?",
+    "reference": "La coréférence relie les expressions qui désignent la même entité dans un texte, comme un pronom et son antécédent.",
+    "motsCles": ["même entité|même personne|même chose", "pronom", "antécédent"]
+  },
+  {
+    "id": "ref-tfidf",
+    "chapitre": "Ch5",
+    "notion": "TF-IDF",
+    "question": "Explique le principe du TF-IDF.",
+    "reference": "Le TF-IDF pondère un mot selon sa fréquence dans le document et sa rareté dans le corpus : un mot présent dans presque tous les documents reçoit un poids faible.",
+    "motsCles": ["fréquence", "rareté|rare", "document", "corpus", "poids|pondère"]
+  },
+  {
+    "id": "ref-fasttext",
+    "chapitre": "Ch5",
+    "notion": "FastText",
+    "question": "Pourquoi FastText gère-t-il les mots inconnus ?",
+    "reference": "FastText représente un mot par la somme des vecteurs de ses n-grammes de caractères : il peut donc construire un vecteur pour un mot inconnu à partir de ses morceaux.",
+    "motsCles": ["n-grammes|sous-chaînes|morceaux", "caractères", "vecteur", "somme"]
+  },
+  {
+    "id": "ref-perplexite",
+    "chapitre": "Ch6",
+    "notion": "perplexité",
+    "question": "Que mesure la perplexité ?",
+    "reference": "La perplexité mesure la capacité d'un modèle de langage à prédire un texte. Plus elle est basse, moins le modèle est surpris. Elle se calcule sur un corpus de test.",
+    "motsCles": ["modèle de langage", "prédire|prédiction", "basse|faible", "test"]
+  },
+  {
+    "id": "ref-attention",
+    "chapitre": "Ch6",
+    "notion": "attention",
+    "question": "À quoi sert l'attention dans un modèle ?",
+    "reference": "L'attention permet au modèle de pondérer les parties de l'entrée les plus utiles à chaque étape, en comparant une requête à des clés pour calculer des poids.",
+    "motsCles": ["pondérer|poids", "entrée", "requête", "clés"]
+  },
+  {
+    "id": "ref-lora",
+    "chapitre": "Ch7",
+    "notion": "LoRA",
+    "question": "Quel est l'avantage de LoRA par rapport au fine-tuning complet ?",
+    "reference": "LoRA ajoute de petites matrices de faible rang et garde les poids d'origine gelés. Il réduit fortement le nombre de paramètres à entraîner et la mémoire nécessaire, alors que le fine-tuning complet met à jour tous les poids.",
+    "motsCles": ["faible rang|petites matrices", "gelés|figés", "paramètres", "mémoire|ressources|gpu"]
+  },
+  {
+    "id": "ref-fewshot",
+    "chapitre": "Ch8",
+    "notion": "few-shot",
+    "question": "Quelle est la différence entre zero-shot et few-shot ?",
+    "reference": "Le zero-shot donne la consigne au LLM sans exemple, alors que le few-shot ajoute quelques exemples dans la consigne.",
+    "motsCles": ["sans exemple|aucun exemple", "quelques exemples|exemples", "consigne|prompt"]
+  },
+  {
+    "id": "ref-rag",
+    "chapitre": "Ch9",
+    "notion": "RAG",
+    "question": "Quel est le principe du RAG ?",
+    "reference": "Le RAG fournit au LLM des passages retrouvés dans un corpus avant de répondre. La réponse s'appuie sur des sources citées, ce qui réduit les hallucinations sans les supprimer.",
+    "motsCles": ["passages|documents", "corpus", "sources|citer", "hallucinations"]
+  },
+  {
+    "id": "ref-arabizi",
+    "chapitre": "Ch10",
+    "notion": "arabizi",
+    "question": "Qu'est-ce que l'arabizi ?",
+    "reference": "L'arabizi écrit le dialecte en lettres latines avec des chiffres, comme le 3 pour la lettre ain.",
+    "motsCles": ["dialecte|arabe|tunisien", "lettres latines|alphabet latin", "chiffres"]
+  },
+  {
+    "id": "ref-hallucination",
+    "chapitre": "Ch11",
+    "notion": "hallucination",
+    "question": "Qu'est-ce qu'une hallucination d'un LLM ?",
+    "reference": "Une hallucination est une information fausse produite par un modèle avec assurance, comme une citation, un chiffre ou une référence inventés.",
+    "motsCles": ["fausse|inventée|erronée", "assurance|convaincante", "modèle|LLM"]
+  }
+]

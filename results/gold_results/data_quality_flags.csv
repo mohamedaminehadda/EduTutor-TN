@@ -1,0 +1,5 @@
+question,student_answer,reference_answer,teacher_score,lang
+Qu'est-ce que « méthode la plus connue » ?,La méthode la plus connue est,La méthode la plus connue est les K plus proches voisin .,11.0,fr
+Qu'est-ce que « Notre unique échantillon » ?,Notre unique échantillon est le,"Notre unique échantillon est le suivant : entrées=[2, 3] et sortie=[1].",12.0,fr
+Qu'est-ce que « Caractéristiques dynamiques » ?,Caractéristiques dynamiques sont :,"Caractéristiques dynamiques sont : Priorité, environnement d’exécution...",12.0,fr
+Qu'est-ce que « Ces règles » ?,Ces règles sont exhaustives,Ces règles sont exhaustives et mutuellement exclusives (pas d’ambiguité).,13.0,fr

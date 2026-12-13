@@ -1,0 +1,17 @@
+{
+  "origine": "Exemples générés par IA pour vérifier le code. Ce ne sont PAS des annotations humaines.",
+  "questions": [
+    { "question": "Qu'est-ce que la tokenisation ?", "langue": "fr", "attendues": ["Ch2-1"] },
+    { "question": "C'est quoi le lissage ?", "langue": "fr", "attendues": ["Ch6-1"] },
+    { "question": "Comment fonctionne le reranker ?", "langue": "fr", "attendues": ["Ch9-3"] },
+    { "question": "Que mesure le coefficient kappa ?", "langue": "fr", "attendues": ["Ch1-4"] },
+    { "question": "ما هي الهلوسة ؟", "langue": "ar", "attendues": ["Ch11-1"] },
+    { "question": "ما هو التحيز ؟", "langue": "ar", "attendues": ["Ch11-2"] },
+    { "question": "شنوة معناها التوكنيزاسيون ؟", "langue": "tn", "attendues": ["Ch2-1"] },
+    { "question": "chnowa ma3neha l'arabizi ?", "langue": "tn", "attendues": ["Ch10-3"] },
+    { "question": "kifech na3mel fine-tuning ?", "langue": "tn", "attendues": ["Ch7-3"] },
+    { "question": "Quelle est la capitale de la France ?", "langue": "fr", "attendues": [] },
+    { "question": "ما هي عاصمة تونس ؟", "langue": "ar", "attendues": [] },
+    { "question": "chnowa a7sen restaurant fi tounes ?", "langue": "tn", "attendues": [] }
+  ]
+}

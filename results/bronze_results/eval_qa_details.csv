@@ -1,0 +1,30 @@
+question,answerable,top_score,hit_rank,abstained,gold,top1
+Qu'est ce que les paramètres du modèle?,1,0.20886075733718462,1.0,False,ch3eeplearning p.4.0,"ch3eeplearning p.[3, 4, 5]"
+Qu'est ce que Les hyperparamètres?,1,0.2586083539053422,4.0,False,ch3eeplearning p.5.0,chap1deeplearning p.[20]
+C'est quoi le taux d'apprentissage?,1,0.2926725977431017,1.0,False,ch3eeplearning p.6.0,"ch3eeplearning p.[5, 6]"
+C'est quoi les époques?,1,0.20716075882405577,1.0,False,ch3eeplearning p.16.0,"ch3eeplearning p.[15, 16, 17]"
+C'est quoi ANN?,1,0.15311819780048547,1.0,False,Ch2_ANN p.2.0,"Ch2_ANN p.[1, 2, 3]"
+Quelles sont les couches de ANN?,1,0.14427194393448986,1.0,False,Ch2_ANN p.3.0,"Ch2_ANN p.[3, 4, 5]"
+Quelles sont les limites de RNN?,1,0.11749255261531852,2.0,True,Chapter 5_RNN.pptx p.5.0,"Chapter 5_RNN.pptx p.[3, 4]"
+C'est quoi un encodeur?,1,0.16457586673648594,5.0,False,Ch7_autoencoders.pptx p.3.0,"Ch7_autoencoders.pptx p.[5, 6, 7]"
+Quelles sont les types d' auto-encodeurs?,1,0.1882501786165768,1.0,False,Ch7_autoencoders.pptx p.5.0,"Ch7_autoencoders.pptx p.[4, 5]"
+Quelles sont les types d'apprentissages?,1,0.10672704837358608,,True,Chap2Apprentissage non superviséP2 p.3.0,"chap1deeplearning p.[19, 20]"
+C'est quoi le Java?,1,0.21048638723240526,1.0,False,Chapitre1 p.12.0,"Chapitre1 p.[9, 10, 11, 12]"
+C'est quoi une classe?,1,0.08546094001143405,,True,Chapitre1 p.17.0,"Chapitre1 p.[9, 10, 11, 12]"
+C'est quoi une variable?,1,0.10834102857953878,,True,Chapitre1 p.19.0,"Chapitre1 p.[8, 9]"
+Quelle est le role d'un constructeur?,1,0.1942516903723125,1.0,False,Chapitre2 p.13.0,"Chapitre2 p.[13, 14]"
+Comment déclarer une méthode?,1,0.1358126908246293,,False,Chapitre2 p.18.0,"Chapitre 8_ Interfaces p.[15, 16]"
+C'est quoi un tableau en Java?,1,0.15833538605006253,2.0,False,Chapitre-3_-Classe-et-Objet-Partie-2 p.3.0,"Chapitre1 p.[9, 10, 11, 12]"
+Comment déclarer un tableau?,1,0.10347414824593462,,True,Chapitre-3_-Classe-et-Objet-Partie-2 p.4.0,"Ch2_ANN p.[25, 26, 27]"
+C'est quoi une assosiation?,1,0.09695754865207305,,True,Chapitre-3_-Classe-et-Objet-Partie-2 p.8.0,"Chapitre1 p.[9, 10, 11, 12]"
+C'est quoi les packages en Java?,1,0.17272468331536237,1.0,False,Chapitre-4_-Encapsulation p.3.0,"Chapitre-4_-Encapsulation p.[1, 2, 3, 4]"
+C'est quoi l'encapsulation?,1,0.12627559105148717,2.0,False,Chapitre-4_-Encapsulation p.7.0,"Chapitre-4_-Encapsulation p.[9, 10, 11]"
+C'est quoi SQL?,1,0.08390138821947929,,True,Cours_SGBD p.24.0,"Chapitre1 p.[9, 10, 11, 12]"
+C'est quoi traitement du language naturel?,1,0.18995765122831038,,False,Chapitre-2-Analyse-lexicale_Complement-1 p.2.0,"Chapitre 1 NLP p.[1, 2, 3]"
+C'est quoi Tokenisation?,1,0.1367557494905409,3.0,False,Chapitre 1 NLP p.36.0,"Chapitre 1 NLP p.[1, 2, 3]"
+C'est quoi Segmentation du texte?,1,0.20487806690077337,1.0,False,Chapitre 1 NLP p.35.0,"Chapitre 1 NLP p.[34, 35]"
+Quelles sont les avantages de TLN?,0,0.10893943015300739,,True,-,Chapitre 1 NLP p.[47]
+Comment fonctionne un transformer?,0,0.10672234567467438,,True,-,Chapitre 1 NLP p.[47]
+C'est quoi la Big Data?,0,0.14998519731509452,,False,-,chap1deeplearning p.[31]
+C'est Quoi Pascale?,0,0.09695754865207305,,True,-,"Chapitre1 p.[9, 10, 11, 12]"
+C'est quoi Kibana?,0,0.09695754865207305,,True,-,"Chapitre1 p.[9, 10, 11, 12]"

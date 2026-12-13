@@ -1,0 +1,19 @@
+{
+  "origine": "Questions de paraphrase SYNTHÉTIQUES (peu de mots communs avec le cours) rédigées par un assistant IA pour comparer la recherche lexicale et la recherche dense. Ce ne sont PAS des annotations humaines. Jeu dev : sert à régler les seuils.",
+  "questions": [
+    { "question": "Comment diviser une phrase en morceaux exploitables par une machine ?", "langue": "fr", "attendues": ["Ch2-1", "Ch2-4"] },
+    { "question": "Pourquoi un assistant IA invente-t-il des faits faux ?", "langue": "fr", "attendues": ["Ch11-1"] },
+    { "question": "Comment réduire le coût mémoire de l'adaptation d'un gros modèle ?", "langue": "fr", "attendues": ["Ch7-4", "Ch7-3"] },
+    { "question": "Comment un réseau choisit-il quels mots regarder dans la phrase ?", "langue": "fr", "attendues": ["Ch6-4", "Ch6-5"] },
+    { "question": "Comment mesurer si deux personnes qui annotent sont d'accord ?", "langue": "fr", "attendues": ["Ch1-4"] },
+    { "question": "Comment fusionner les résultats d'une recherche par mots et d'une recherche sémantique ?", "langue": "fr", "attendues": ["Ch9-3"] },
+    { "question": "Dans quels cas le système doit-il refuser de répondre ?", "langue": "fr", "attendues": ["Ch9-4"] },
+    { "question": "كيف يكتب التونسيون بحروف لاتينية ؟", "langue": "ar", "attendues": ["Ch10-3"] },
+    { "question": "لماذا تعطي النماذج معلومات خاطئة بثقة ؟", "langue": "ar", "attendues": ["Ch11-1"] },
+    { "question": "kifech na3ref ken zouz annotateurs mtafkin ?", "langue": "tn", "attendues": ["Ch1-4"] },
+    { "question": "Comment faire cuire du riz ?", "langue": "fr", "attendues": [] },
+    { "question": "Quel est le prix d'un billet de train Tunis Sfax ?", "langue": "fr", "attendues": [] },
+    { "question": "كيف أتعلم السباحة ؟", "langue": "ar", "attendues": [] },
+    { "question": "wa9tech yebda el match mta3 l'Espérance ?", "langue": "tn", "attendues": [] }
+  ]
+}
